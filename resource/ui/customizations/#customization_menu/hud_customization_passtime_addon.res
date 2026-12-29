@@ -4,7 +4,7 @@
 	{
 		"Customizations_Panel"
 		{
-			"HUD_Crosshairs_p4ss_Selection"
+			"HUD_Pass_p4ss_Menu"
 			{
 				"boxaddon"
 				{
